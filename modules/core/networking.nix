@@ -13,6 +13,7 @@
     allowedTCPPorts = [
       53317 # Localsend
       25565 # Minecraft
+      9757 # WiVRn
     ];
 
     allowedTCPPortRanges = [
@@ -25,6 +26,8 @@
     allowedUDPPorts = [
       53317 # Localsend
       44453 # Minecraft
+      5353 # WiVRn
+      9757 # WiVRn
       4445
       1900
     ];
