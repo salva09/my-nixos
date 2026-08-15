@@ -23,8 +23,8 @@ in
             src = prev.fetchFromGitHub {
               owner = "salva09";
               repo = "nixpkgs";
-              rev = "789991c4867f1391fdf4be69e9f3fa07a39958c9";
-              hash = "sha256-9h1rdPN/doJ6ldWg93baGw+Q3w8ATTgFf7C8tAQr2xI=";
+              rev = "2a80dca18295869d5f9517587f916769e2d0d4f4";
+              hash = "sha256-d/xa78MMTBAWJ64bpl8/2JtVGtIL56J+KoWP4fqlin0=";
             };
 
             byName = name: "${src}/pkgs/by-name/${builtins.substring 0 2 name}/${name}/package.nix";
