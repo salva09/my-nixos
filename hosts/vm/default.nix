@@ -1,4 +1,5 @@
 {
+  pkgs,
   ...
 }:
 
@@ -6,7 +7,6 @@
   imports = [
     ./hardware.nix
     ../../modules/core/default.nix
-    ../../modules/desktop/default.nix
     ../../modules/desktop/cosmic.nix
   ];
 
@@ -29,4 +29,11 @@
       "-display gtk,gl=on" # Use GTK with OpenGL acceleration
     ];
   };
+
+  services.gnome.gnome-keyring.enable = false;
+  services.oo7.enable = true;
+
+  environment.systemPackages = with pkgs; [
+    ashpd-demo
+  ];
 }
