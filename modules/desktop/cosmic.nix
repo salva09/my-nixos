@@ -24,7 +24,8 @@
   services.gnome.gcr-ssh-agent.enable = false;
   programs.gnome-disks.enable = true;
 
-  fonts.packages = [
-    pkgs.rubik
+  fonts.packages = with pkgs; [
+    rubik
+    nerd-fonts.noto
   ];
 }

@@ -19,7 +19,6 @@ in
       "gamemode"
       "i2c"
     ];
-    autoSubUidGidRange = true;
   };
 
   programs.bash = {
