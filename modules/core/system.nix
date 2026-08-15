@@ -5,8 +5,8 @@
     settings = {
       use-xdg-base-directories = true;
       auto-optimise-store = true;
-      max-jobs = 1;
-      cores = 8;
+      max-jobs = 8;
+      cores = 0;
 
       trusted-users = [
         "root"
