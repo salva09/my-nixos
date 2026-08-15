@@ -20,7 +20,7 @@
     jack.enable = true;
   };
 
-  services.tuned.enable = true;
+  services.tuned.enable = false;
 
   services.flatpak.enable = true;
 }
