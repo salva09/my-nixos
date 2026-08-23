@@ -2,11 +2,11 @@
   "nodes": {
     "nixpkgs": {
       "locked": {
-        "lastModified": 1786599213,
-        "narHash": "sha256-yNJd40f11EzXBjSByCB7IPpeFFAdeoSKKM67dGkfFoU=",
+        "lastModified": 1787360063,
+        "narHash": "sha256-dt4WdcvsA8/RCe+VZZwqU0X+XMM3wBbGCWA0/sFWzGo=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0e251e24a4f24e036a084b6b4b2d2491af4167f4",
+        "rev": "2c423e03bbafcff28bfadc6781a4a8257f205cb5",
         "type": "github"
       },
       "original": {
@@ -18,16 +18,16 @@
     },
     "nixpkgs-test": {
       "locked": {
-        "lastModified": 1784850996,
-        "narHash": "sha256-wPO66Dnst3tcrsdh58a03aLzpm8Nm/8yckSEy/+jWc0=",
-        "ref": "oo7-fixes",
-        "rev": "23e649b68ce4647fb2eba2c95c23b0dd6ae19781",
-        "revCount": 1039813,
+        "lastModified": 1784743431,
+        "narHash": "sha256-NeL2mGt+Szw+fVOaDMLRvj2SETWt4GqnsD3wgJt6UWs=",
+        "ref": "cosmic-oo7-migration",
+        "rev": "4dc1e59e52a476a76cd5bd2dd4039c952c5a93a6",
+        "revCount": 1039823,
         "type": "git",
         "url": "file:///home/salva/Projects/nixpkgs"
       },
       "original": {
-        "ref": "oo7-fixes",
+        "ref": "cosmic-oo7-migration",
         "type": "git",
         "url": "file:///home/salva/Projects/nixpkgs"
       }
