@@ -12,9 +12,10 @@
     ../../modules/extra/peripherals.nix
     ../../modules/extra/gaming.nix
     ../../modules/extra/overlays.nix
+    ../../modules/extra/virtualisation.nix
   ];
 
-  overlays.cosmic.enable = true;
+  overlays.cosmic.enable = false;
 
   networking.hostName = "salvas-desktop";
 
