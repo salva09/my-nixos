@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    nixpkgs-test.url = "git+file:///home/salva/Projects/nixpkgs?ref=cosmic-oo7-migration";
+    nixpkgs-test.url = "git+file:///home/salva/Projects/nixpkgs?ref=oo7-fixes";
   };
 
   outputs =
