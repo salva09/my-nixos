@@ -5,7 +5,7 @@
     settings = {
       use-xdg-base-directories = true;
       auto-optimise-store = true;
-      max-jobs = 8;
+      max-jobs = 4;
       cores = 0;
 
       trusted-users = [
@@ -32,16 +32,21 @@
 
   documentation.nixos.enable = false;
 
-  programs.appimage.enable = true;
-  programs.appimage.binfmt = true;
-  programs.appimage.package = pkgs.appimage-run.override {
-    extraPkgs = pkgs: [
-      pkgs.hidapi
-      pkgs.udev
-      pkgs.icu
-      pkgs.gsettings-desktop-schemas
-      pkgs.gtk3
-    ];
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+    package = pkgs.appimage-run.override {
+      extraPkgs =
+        pkgs: with pkgs; [
+          fuse
+          hidapi
+          udev
+          icu
+          gsettings-desktop-schemas
+          gtk3
+          lz4
+        ];
+    };
   };
 
   programs.nix-ld.enable = true;
