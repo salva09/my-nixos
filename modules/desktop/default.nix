@@ -1,6 +1,8 @@
 { ... }:
 
 {
+  imports = [ ../extra/misc-usr-fix.nix ];
+
   services.dbus.implementation = "broker";
 
   services.upower.enable = true;
