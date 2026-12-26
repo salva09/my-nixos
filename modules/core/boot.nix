@@ -13,6 +13,8 @@
       "vt.global_cursor_default=0"
     ];
 
+    kernelModules = [ "ntsync" ];
+
     loader = {
       systemd-boot = {
         enable = true;
@@ -21,11 +23,6 @@
       };
       efi.canTouchEfiVariables = true;
       timeout = 0;
-    };
-
-    initrd = {
-      systemd.enable = true;
-      verbose = false;
     };
 
     consoleLogLevel = 0;

@@ -21,10 +21,10 @@ in
           final: prev:
           let
             src = prev.fetchFromGitHub {
-              owner = "salva09";
+              owner = "thefossguy";
               repo = "nixpkgs";
-              rev = "2a80dca18295869d5f9517587f916769e2d0d4f4";
-              hash = "sha256-d/xa78MMTBAWJ64bpl8/2JtVGtIL56J+KoWP4fqlin0=";
+              rev = "3aaa60d7ee8dfdf219b7ea93077b17af119868bb";
+              hash = "sha256-6kEj+YQCtWEXsX5cffxTjWiqm/DRfTVCkGUqiEd6Mwk=";
             };
 
             byName = name: "${src}/pkgs/by-name/${builtins.substring 0 2 name}/${name}/package.nix";

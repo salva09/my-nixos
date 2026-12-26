@@ -8,12 +8,13 @@
     ../../modules/desktop/cosmic.nix # Desktop Environment
 
     # Optional modules
+    ../../modules/extra/applications.nix
     ../../modules/extra/peripherals.nix
     ../../modules/extra/gaming.nix
     ../../modules/extra/overlays.nix
   ];
 
-  overlays.cosmic.enable = false;
+  overlays.cosmic.enable = true;
 
   networking.hostName = "salvas-desktop";
 
