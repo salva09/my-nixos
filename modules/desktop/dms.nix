@@ -1,21 +1,20 @@
 { pkgs, inputs, ... }:
 
 {
+  imports = [ inputs.niri-nix.nixosModules.default ];
+
   services.displayManager.dms-greeter = {
     enable = true;
     configHome = "/home/salva";
     compositor.name = "niri";
-    package = inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    package = inputs.dank-greeter.packages.${pkgs.stdenv.hostPlatform.system}.default;
   };
 
-  nixpkgs.overlays = [ inputs.niri.overlays.niri ];
-  programs.niri.package = pkgs.niri-unstable;
   programs.niri.enable = true;
 
   programs.dms-shell = {
     enable = true;
     package = inputs.dms.packages.${pkgs.stdenv.hostPlatform.system}.default;
-    quickshell.package = inputs.quickshell.packages.${pkgs.stdenv.hostPlatform.system}.quickshell;
 
     systemd = {
       enable = true; # Systemd service for auto-start
@@ -48,11 +47,12 @@
     XDG_CURRENT_DESKTOP = "niri";
     QT_QPA_PLATFORM = "wayland";
     ELECTRON_OZONE_PLATFORM_HINT = "auto";
-    QT_QPA_PLATFORMTHEME = "gtk3";
+    QT_QPA_PLATFORMTHEME = "qt6ct";
     QT_QPA_PLATFORMTHEME_QT6 = "qt6ct";
   };
 
-  # services.gnome.gnome-keyring.enable = true;
+  services.gnome.gnome-keyring.enable = true;
+  services.gnome.gcr-ssh-agent.enable = false;
   services.gnome.core-apps.enable = true;
   environment.gnome.excludePackages = with pkgs; [
     gnome-tour
@@ -67,10 +67,7 @@
     adw-gtk3
     qt6Packages.qt6ct
     adwaita-icon-theme
-
-    ghostty
     bazaar
-    mission-center
   ];
 
   fonts.packages = with pkgs; [
